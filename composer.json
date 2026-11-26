@@ -1,0 +1,14 @@
+{
+    "name": "vaultody/sdk",
+    "description": "The official Vaultody SDK for PHP (name reservation; the first real release is 0.1.0).",
+    "type": "library",
+    "license": "Apache-2.0",
+    "homepage": "https://vaultody.com",
+    "support": {
+        "source": "https://github.com/Vaultody-com/vaultody-sdk",
+        "issues": "https://github.com/Vaultody-com/vaultody-sdk/issues"
+    },
+    "require": {
+        "php": ">=8.2"
+    }
+}
